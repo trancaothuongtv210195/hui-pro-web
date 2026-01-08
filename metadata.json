@@ -1,0 +1,8 @@
+
+{
+  "name": "HụiPro - Quản Lý Hụi Thông Minh",
+  "description": "Ứng dụng quản lý dây hụi chuyên nghiệp với giao diện hiện đại, giúp chủ hụi và thành viên theo dõi đóng tiền, hốt hụi và tính toán tài chính chính xác.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
